@@ -106,8 +106,8 @@
   }
 
   function build(){
-    var count = Math.round((W * H) / 700);
-    count = clamp(count, 520, 900);
+    var count = Math.round((W * H) / 600);
+    count = clamp(count, 560, 950);
     parts.length = 0;
     for (var i = 0; i < count; i++){
       var t = (i / count) * Math.PI * 2 + (Math.random() - 0.5) * 0.05;
@@ -123,7 +123,7 @@
         sy: Math.sin(ang) * rad * 0.85,
         d: Math.random() * 0.55,
         s: R * (0.030 + Math.random() * 0.038),
-        a: inner ? 0.22 + Math.random() * 0.30 : 0.72 + Math.random() * 0.28,
+        a: inner ? 0.16 + Math.random() * 0.24 : 0.74 + Math.random() * 0.26,
         tw: 0.8 + Math.random() * 1.8,
         ph: Math.random() * Math.PI * 2
       });
